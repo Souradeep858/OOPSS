@@ -30,6 +30,7 @@ public class Demo {
     Random(int x, int y){
         this.x=x;
         this.y=y;
+        
     }
 }
 // there is no concept of call by reference in java 2nd one is also call by value but another way(object specific)
